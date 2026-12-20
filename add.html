@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+    
+<head>
+    <meta charset="UTF-8">
+    <title>図面追加</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>図面追加ページ</h1>
+<h2>図面情報を入力</h2>
+
+<div>
+    <label>図面名</label>
+    <input id="drawingName" type="text" placeholder="例：平面図E">
+</div>
+
+<div>
+    <label>分類</label>
+    <input id="drawingCategory" type="text" placeholder="例：建築">
+</div>
+
+<div>
+    <label>図面番号</label>
+    <input id="drawingNumber" type="text" placeholder="例：A105">
+</div>
+
+<div>
+<label for="registrationDate">登録日付</label>
+<input type="date" id="registrationDate">
+</div>
+
+<div>
+<label for="drafter">登録者</label>
+<input type="text" id="drafter" placeholder="製図者名を入力">
+</div>
+
+<div>
+<label for="revision">改定番号</label>
+<input type="text" id="revision" placeholder="例：Rev.01">
+</div>
+
+<button id="addButton">登録する</button><br>
+<p id="message"></p>
+
+    <a href="index.html">検索ページへ戻る</a>
+
+    <script src="add.js"></script>
+
+</body>
+</html>

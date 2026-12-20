@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+    <center>
+<head>
+    <meta charset="UTF-8">
+    <title>図面検索システム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>図面検索システム</h1>
+
+ <div class="searchArea">
+<div>
+    <label>図面名</label>
+    <input id="searchName" type="text" placeholder="図面名を入力">
+</div><div>
+    <label>分類</label>
+    <input id="searchCategory" type="text" placeholder="分類を入力">
+</div><div>
+    <label>図面番号</label>
+    <input id="searchNumber" type="text" placeholder="図面番号を入力">
+</div><div>
+    <label>登録日</label>
+    <input id="searchDate" type="date">
+</div><div>
+    <label>作成者</label>
+    <input id="searchDrafter" type="text" placeholder="作成者を入力">
+</div>
+</div>
+
+<button id="searchButton">検索</button>
+<a href="add.html">図面追加</a>
+
+
+    <p id="resultCount"></p>
+    <div id="list"></div>
+    
+
+
+
+    <script src="script.js"></script>
+    </center>
+</body>
+</html>
